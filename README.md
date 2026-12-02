@@ -34,7 +34,7 @@ A hands-on collection of small, self-contained C++ programs that teach **Object-
 | [`section_5`](section_5) | Inheritance | `public` / `protected` / `private` inheritance, the five inheritance types, construction and destruction order |
 | [`section_6`](section_6) | Inheritance (continued) | multiple inheritance, ambiguity, the Diamond problem, `virtual` inheritance |
 | [`section_7`](section_7) | Polymorphism | function overloading, overriding, `virtual` functions, virtual destructors, abstract classes, default-argument pitfalls |
-| [`section_8`](section_8) | Operator Overloading | member vs `friend` operators, unary / binary operators, pre- vs post-increment, `<<` / `>>`, `[]`, `explicit` constructors |
+| [`section_8`](section_8) | Operator Overloading | overloading `+` / `-` as member functions, unary vs binary operators, pre-increment `++` vs post-decrement `--` |
 
 > More sections will be added as the course progresses. Section numbers match the course sections, so some numbers may be absent from the repository.
 

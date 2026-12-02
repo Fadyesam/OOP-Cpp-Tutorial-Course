@@ -1,4 +1,4 @@
-// Section C - Q3: جمع وقتين (ساعات ودقائق)
+// Section C - Q3: ما ناتج البرنامج؟ (Time)
 #include <iostream>
 using namespace std;
 
@@ -9,16 +9,12 @@ public:
 
     Time operator+(Time t) {
         minutes = minutes + t.minutes;               // 50 + 30 = 80
-        hours = hours + t.hours + minutes / 60;      // 2 + 1 + 1 = 4
+        hours = hours + t.hours + minutes / 60;      // 2 + 1 + (80 / 60 = 1) = 4
         minutes %= 60;                               // 80 % 60 = 20
         return Time(hours, minutes);
     }
-    // تنبيه: هذه النسخة (كما في الورقة) تعدّل الطرف الأيسر t1 أيضًا،
-    // انظر hard2_operator_modifies_left.cpp للنسخة الصحيحة
 
-    void display() {
-        cout << hours << "h " << minutes << "m" << endl;
-    }
+    void display() { cout << hours << "h " << minutes << "m" << endl; }
 };
 
 int main() {
@@ -27,3 +23,4 @@ int main() {
     t3.display();    // 4h 20m
     return 0;
 }
+// الناتج: 4h 20m
