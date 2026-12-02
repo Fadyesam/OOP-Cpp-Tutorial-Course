@@ -10,7 +10,6 @@ bin/
 *.exp
 *.lib
 *.a
-section_3/Circle_Project/circle_app
 
 # ---- CMake generated ----
 CMakeCache.txt
